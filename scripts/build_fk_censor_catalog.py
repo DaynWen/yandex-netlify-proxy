@@ -5,12 +5,12 @@ Standard library only. Does not call Yandex or any music API.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
 import urllib.request
 from collections import Counter
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -221,7 +221,7 @@ def build_catalog(data: dict[str, Any]) -> tuple[list[dict[str, Any]], int]:
     return rows, storage_group_count
 
 
-def make_report(rows: list[dict[str, Any]], group_count: int) -> str:
+def make_report(rows: list[dict[str, Any]], group_count: int, source_fingerprint: str) -> str:
     total = len(rows)
     title_count = sum(bool(row["title"]) for row in rows)
     artist_count = sum(bool(row["artists"]) for row in rows)
@@ -231,8 +231,8 @@ def make_report(rows: list[dict[str, Any]], group_count: int) -> str:
 
     lines = [
         "# FkCensorData catalog report", "",
-        f"- Generated (UTC): {datetime.now(timezone.utc).isoformat()}",
         f"- Source: {SOURCE_URL}",
+        f"- Source SHA-256: `{source_fingerprint}`",
         f"- Total unique audio IDs: **{total}**",
         f"- Records with title: **{title_count}**",
         f"- Records with artist: **{artist_count}**",
@@ -277,6 +277,7 @@ def main() -> None:
     print("Downloading FkCensorData index...", flush=True)
     data = download_index()
     rows, group_count = build_catalog(data)
+    source_fingerprint = hashlib.sha256(\n        json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")\n    ).hexdigest()
     print(f"Found {len(rows)} unique audio IDs in {group_count} storage groups.", flush=True)
 
     if len(rows) < MIN_AUDIO_IDS:
@@ -288,12 +289,12 @@ def main() -> None:
     catalog = {
         "schemaVersion": 1,
         "source": SOURCE_URL,
-        "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "sourceSha256": source_fingerprint,
         "totalAudioIds": len(rows),
         "tracks": rows,
     }
     OUT_JSON.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    OUT_REPORT.write_text(make_report(rows, group_count), encoding="utf-8")
+    OUT_REPORT.write_text(make_report(rows, group_count, source_fingerprint), encoding="utf-8")
     print(f"Wrote {OUT_JSON.name} and {OUT_REPORT.name}.", flush=True)
 
 
