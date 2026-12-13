@@ -1,7 +1,7 @@
 # FkCensorData catalog report
 
-- Generated (UTC): 2026-12-13T15:13:03.234712+00:00
 - Source: https://raw.githubusercontent.com/fcensor-data/FkCensorData/main/list_v2.json
+- Source SHA-256: `df63d5de8475130f4e8c18058b52e041ec282f3a35ec86d9322e488a8b8af2fe`
 - Total unique audio IDs: **3306**
 - Records with title: **372**
 - Records with artist: **348**
