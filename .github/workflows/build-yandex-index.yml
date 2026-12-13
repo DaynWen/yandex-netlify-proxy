@@ -32,14 +32,14 @@ jobs:
       - name: Build FkCensorData catalog
         run: python scripts/build_fk_censor_catalog.py
 
-      - name: Commit catalog and report
+      - name: Commit catalog and metadata audit
         run: |
-          if [ -z "$(git status --porcelain -- fk-censor-catalog.json fk-censor-report.md)" ]; then
+          if [ -z "$(git status --porcelain -- fk-censor-catalog.json fk-censor-report.md fk-censor-unresolved.json fk-censor-155s-candidates.json)" ]; then
             echo 'Catalog unchanged.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+users.noreply.github.com'
-          git add fk-censor-catalog.json fk-censor-report.md
+          git add fk-censor-catalog.json fk-censor-report.md fk-censor-unresolved.json fk-censor-155s-candidates.json
           git commit -m 'Update FkCensorData audio catalog'
           git push
