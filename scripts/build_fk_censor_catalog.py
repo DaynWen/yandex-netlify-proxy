@@ -277,7 +277,9 @@ def main() -> None:
     print("Downloading FkCensorData index...", flush=True)
     data = download_index()
     rows, group_count = build_catalog(data)
-    source_fingerprint = hashlib.sha256(\n        json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")\n    ).hexdigest()
+    source_fingerprint = hashlib.sha256(
+        json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    ).hexdigest()
     print(f"Found {len(rows)} unique audio IDs in {group_count} storage groups.", flush=True)
 
     if len(rows) < MIN_AUDIO_IDS:
