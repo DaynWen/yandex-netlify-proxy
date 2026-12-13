@@ -10,7 +10,8 @@
     "filledTitles": 0,
     "filledArtists": 0,
     "filledAlbums": 0,
-    "failedBatches": 1
+    "failedBatches": 1,
+    "lastError": "HTTP 451: {\"name\":\"Unavailable For Legal Reasons\",\"message\":\"\"}"
   },
   "tracks": [
     {
