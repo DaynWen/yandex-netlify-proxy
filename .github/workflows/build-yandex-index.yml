@@ -30,6 +30,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Validate Python scripts
+        run: python -m py_compile scripts/build_fk_censor_catalog.py scripts/enrich_fk_censor_catalog.py scripts/search_fk_censor_lyrics.py
+
       - name: Build FkCensorData catalog
         run: python scripts/build_fk_censor_catalog.py
 
