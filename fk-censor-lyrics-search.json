@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "durationMs": 155000,
-  "toleranceMs": 5000,
+  "durationMs": null,
+  "toleranceMs": null,
+  "allCatalogLyrics": true,
   "queries": [
     "стены все в баллоне",
     "на районе гасится барыга",
@@ -10,8 +11,8 @@
     "моя жизнь как треугольник",
     "понедельник или вторник"
   ],
-  "candidateCount": 146,
+  "candidateCount": 1460,
   "matches": [],
-  "withoutLyrics": 68,
+  "withoutLyrics": 0,
   "fetchErrors": []
 }
