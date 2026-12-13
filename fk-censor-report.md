@@ -73,4 +73,10 @@
 - Album artist is inherited only when the album explicitly lists named artists.
 - No individual track title is invented from an album title or track position.
 - FkCensorData audio IDs are not Spotify Track IDs.
-\n\n## Metadata audit\n\n- Records missing title or artist: **2962**\n- Duration-only candidates around 2:35 (150–160 sec): **146**\n- Duration candidates are not verified matches.\n
+
+
+## Metadata audit
+
+- Records missing title or artist: **2962**
+- Duration-only candidates around 2:35 (150–160 sec): **146**
+- Duration candidates are not verified matches.
