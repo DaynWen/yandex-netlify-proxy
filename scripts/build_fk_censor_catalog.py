@@ -89,9 +89,14 @@ def extract_track_meta(source: dict[str, Any]) -> dict[str, dict[str, Any]]:
             continue
         title = meta.get("title") or meta.get("name")
         title = title.strip() if isinstance(title, str) else None
+        fck = meta.get("__fckCensor", {})
+        lyrics = fck.get("lyrics") if isinstance(fck, dict) else None
+        if isinstance(lyrics, str) and lyrics and not lyrics.startswith("http"):
+            lyrics = "https://" + lyrics
         result[track_id] = {
             "title": title or None,
             "artists": clean_names(meta.get("artists")),
+            "lyricsUrl": lyrics if isinstance(lyrics, str) else None,
         }
     return result
 
@@ -128,119 +133,6 @@ def extract_album_membership(source: dict[str, Any]) -> dict[str, list[dict[str,
                     "position": position + 1,
                 })
     return membership
-
-
-def enrich_yandex_metadata(rows: list[dict[str, Any]]) -> dict[str, int]:
-    """Fill missing metadata via Yandex Music's public track lookup API."""
-    import time
-    from urllib.error import HTTPError, URLError
-    from urllib.parse import urlencode
-
-    batch_size = 50
-    eligible = [row["id"] for row in rows if row["id"].isdigit() and len(row["id"]) <= 10]
-    by_id = {row["id"]: row for row in rows}
-    stats = {
-        "eligibleIds": len(eligible), "requestedIds": 0, "matchedTracks": 0,
-        "filledTitles": 0, "filledArtists": 0, "filledAlbums": 0, "failedBatches": 0, "lastError": None,
-    }
-
-    for offset in range(0, len(eligible), batch_size):
-        batch = eligible[offset:offset + batch_size]
-        fields = [("track-ids", track_id) for track_id in batch]
-        fields.append(("with-positions", "true"))
-        request = urllib.request.Request(
-            "https://api.music.yandex.ru/tracks",
-            data=urlencode(fields).encode("utf-8"),
-            headers={
-                "User-Agent": "FkCensorCatalogBuilder/1.0",
-                "Content-Type": "application/x-www-form-urlencoded",
-                "Accept": "application/json",
-                "x-yandex-music-client": "YandexMusicWebNext/1.0.0",
-                "Origin": "https://music.yandex.ru",
-                "Referer": "https://music.yandex.ru/",
-                "X-Requested-With": "XMLHttpRequest",
-                "X-Retpath-Y": "https://music.yandex.ru/",
-                "x-yandex-music-without-invocation-info": "1",
-                "Accept-Language": "ru",
-            },
-            method="POST",
-        )
-        payload = None
-        batch_failed = False
-        for attempt in range(3):
-            try:
-                with urllib.request.urlopen(request, timeout=12) as response:
-                    payload = json.loads(response.read().decode("utf-8"))
-                break
-            except HTTPError as exc:
-                stats["lastError"] = f"HTTP {exc.code}: {exc.read(300).decode('utf-8', errors='replace')}"
-                if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
-                    time.sleep(2 ** (attempt + 1))
-                    continue
-                stats["failedBatches"] += 1
-                batch_failed = True
-                break
-            except (URLError, TimeoutError, json.JSONDecodeError) as exc:
-                stats["lastError"] = f"{type(exc).__name__}: {exc}"
-                if attempt < 2:
-                    time.sleep(2 ** (attempt + 1))
-                    continue
-                stats["failedBatches"] += 1
-                batch_failed = True
-                break
-
-        if batch_failed:
-            break
-
-        if isinstance(payload, dict) and isinstance(payload.get("result"), list):
-            stats["requestedIds"] += len(batch)
-            for track in payload["result"]:
-                if not isinstance(track, dict):
-                    continue
-                track_id = id_string(track.get("id"))
-                row = by_id.get(track_id or "")
-                if row is None:
-                    continue
-                stats["matchedTracks"] += 1
-
-                title = track.get("title")
-                if not row.get("title") and isinstance(title, str) and title.strip():
-                    row["title"] = title.strip()
-                    stats["filledTitles"] += 1
-                    row["metadataSource"].append("yandex_api.title")
-
-                artists = clean_names(track.get("artists"))
-                if not row.get("artists") and artists:
-                    row["artists"] = artists
-                    stats["filledArtists"] += 1
-                    row["metadataSource"].append("yandex_api.artists")
-
-                albums = track.get("albums", [])
-                album_names = []
-                if isinstance(albums, list):
-                    for album in albums:
-                        if isinstance(album, dict):
-                            name = album.get("title") or album.get("name")
-                            if isinstance(name, str) and name.strip():
-                                album_names.append(name.strip())
-                added_album = False
-                for name in album_names:
-                    if name not in row["albumTitles"]:
-                        row["albumTitles"].append(name)
-                        added_album = True
-                if added_album:
-                    stats["filledAlbums"] += 1
-                    row["metadataSource"].append("yandex_api.albums")
-
-                duration = track.get("durationMs")
-                if row.get("durationMs") is None and isinstance(duration, (int, float)) and duration > 0:
-                    row["durationMs"] = int(duration)
-                row["metadataSource"] = list(dict.fromkeys(row["metadataSource"]))
-
-        if offset + batch_size < len(eligible):
-            time.sleep(0.35)
-
-    return stats
 
 
 def build_catalog(data: dict[str, Any]) -> tuple[list[dict[str, Any]], int]:
@@ -304,6 +196,8 @@ def build_catalog(data: dict[str, Any]) -> tuple[list[dict[str, Any]], int]:
                 if meta.get("artists"):
                     row["artists"] = meta["artists"]
                     row["metadataSource"].append("tracks.artists")
+                if meta.get("lyricsUrl"):
+                    row["lyricsUrl"] = meta["lyricsUrl"]
 
                 for album in album_membership.get(audio_id, []):
                     if album["albumTitle"] and album["albumTitle"] not in row["albumTitles"]:
@@ -394,9 +288,6 @@ def main() -> None:
     print("Downloading FkCensorData index...", flush=True)
     data = download_index()
     rows, group_count = build_catalog(data)
-    print("Enriching metadata through public Yandex Music API...", flush=True)
-    enrichment = enrich_yandex_metadata(rows)
-    print(f"Yandex metadata: {enrichment}", flush=True)
     source_fingerprint = hashlib.sha256(
         json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     ).hexdigest()
@@ -413,7 +304,6 @@ def main() -> None:
         "source": SOURCE_URL,
         "sourceSha256": source_fingerprint,
         "totalAudioIds": len(rows),
-        "metadataEnrichment": enrichment,
         "tracks": rows,
     }
     unresolved = [row for row in rows if not (row["title"] and row["artists"])]
@@ -447,9 +337,7 @@ def main() -> None:
         "\n\n## Metadata audit\n\n"
         f"- Records missing title or artist: **{len(unresolved)}**\n"
         f"- Duration-only candidates around 2:35 (150–160 sec): **{len(candidates)}**\n"
-        f"- Yandex API returned tracks: **{enrichment['matchedTracks']}**\n"
-        f"- Titles filled: **{enrichment['filledTitles']}**; artists filled: **{enrichment['filledArtists']}**; albums filled: **{enrichment['filledAlbums']}**\n"
-        f"- Failed API batches: **{enrichment['failedBatches']}**\n"
+
         "- Duration candidates are not verified matches.\n"
     )
     OUT_REPORT.write_text(report, encoding="utf-8")
