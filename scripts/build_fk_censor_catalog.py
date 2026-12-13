@@ -307,6 +307,7 @@ def main() -> None:
         "tracks": rows,
     }
     unresolved = [row for row in rows if not (row["title"] and row["artists"])]
+    tracks_with_lyrics = sum(bool(row.get("lyricsUrl")) for row in rows)
     candidates = [
         row for row in rows
         if isinstance(row.get("durationMs"), (int, float))
@@ -336,6 +337,7 @@ def main() -> None:
     report += (
         "\n\n## Metadata audit\n\n"
         f"- Records missing title or artist: **{len(unresolved)}**\n"
+        f"- Records with linked lyric files: **{tracks_with_lyrics}**\n"
         f"- Duration-only candidates around 2:35 (150–160 sec): **{len(candidates)}**\n"
 
         "- Duration candidates are not verified matches.\n"
