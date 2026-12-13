@@ -34,7 +34,7 @@ jobs:
 
       - name: Commit catalog and report
         run: |
-          if git diff --quiet -- fk-censor-catalog.json fk-censor-report.md; then
+          if [ -z "$(git status --porcelain -- fk-censor-catalog.json fk-censor-report.md)" ]; then
             echo 'Catalog unchanged.'
             exit 0
           fi
