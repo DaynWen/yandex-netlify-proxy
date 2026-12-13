@@ -79,4 +79,7 @@
 
 - Records missing title or artist: **2962**
 - Duration-only candidates around 2:35 (150–160 sec): **146**
+- Yandex API returned tracks: **0**
+- Titles filled: **0**; artists filled: **0**; albums filled: **0**
+- Failed API batches: **60**
 - Duration candidates are not verified matches.
