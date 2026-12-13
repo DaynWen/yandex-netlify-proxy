@@ -157,10 +157,15 @@ def main() -> None:
                             continue
                         album_id = str(album.get("id", ""))
                         album_title = album.get("title") or album.get("name")
+                        added_album = False
                         if album_id.isdigit() and album_id not in item["albumIds"]:
                             item["albumIds"].append(album_id)
+                            added_album = True
                         if isinstance(album_title, str) and album_title.strip() and album_title.strip() not in item["albumTitles"]:
                             item["albumTitles"].append(album_title.strip())
+                            added_album = True
+                        if added_album:
+                            stats["filledAlbums"] += 1
                 duration = track.get("durationMs")
                 if isinstance(duration, (int, float)) and duration > 0:
                     item["durationMs"] = int(duration)
