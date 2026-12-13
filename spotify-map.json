@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "description": "Spotify track ID to FkCensorData audio track ID mapping.",
+  "tracks": {
+    "4D3Vkw3OS5CD6lYQWQMUpK": {
+      "title": "Ice Baby",
+      "artists": ["GUF"],
+      "spotifyDurationMs": 252124,
+      "fkCensorTrackId": "27323567",
+      "storage": "FkCensorData_08",
+      "status": "verified"
+    }
+  }
+}
