@@ -141,7 +141,7 @@ def enrich_yandex_metadata(rows: list[dict[str, Any]]) -> dict[str, int]:
     by_id = {row["id"]: row for row in rows}
     stats = {
         "eligibleIds": len(eligible), "requestedIds": 0, "matchedTracks": 0,
-        "filledTitles": 0, "filledArtists": 0, "filledAlbums": 0, "failedBatches": 0,
+        "filledTitles": 0, "filledArtists": 0, "filledAlbums": 0, "failedBatches": 0, "lastError": None,
     }
 
     for offset in range(0, len(eligible), batch_size):
@@ -149,13 +149,19 @@ def enrich_yandex_metadata(rows: list[dict[str, Any]]) -> dict[str, int]:
         fields = [("track-ids", track_id) for track_id in batch]
         fields.append(("with-positions", "true"))
         request = urllib.request.Request(
-            "https://api.music.yandex.net/tracks",
+            "https://api.music.yandex.ru/tracks",
             data=urlencode(fields).encode("utf-8"),
             headers={
                 "User-Agent": "FkCensorCatalogBuilder/1.0",
                 "Content-Type": "application/x-www-form-urlencoded",
                 "Accept": "application/json",
-                "X-Yandex-Music-Client": "YandexMusicAndroid/24023621",
+                "x-yandex-music-client": "YandexMusicWebNext/1.0.0",
+                "Origin": "https://music.yandex.ru",
+                "Referer": "https://music.yandex.ru/",
+                "X-Requested-With": "XMLHttpRequest",
+                "X-Retpath-Y": "https://music.yandex.ru/",
+                "x-yandex-music-without-invocation-info": "1",
+                "Accept-Language": "ru",
             },
             method="POST",
         )
@@ -167,13 +173,15 @@ def enrich_yandex_metadata(rows: list[dict[str, Any]]) -> dict[str, int]:
                     payload = json.loads(response.read().decode("utf-8"))
                 break
             except HTTPError as exc:
+                stats["lastError"] = f"HTTP {exc.code}: {exc.read(300).decode('utf-8', errors='replace')}"
                 if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
                     time.sleep(2 ** (attempt + 1))
                     continue
                 stats["failedBatches"] += 1
                 batch_failed = True
                 break
-            except (URLError, TimeoutError, json.JSONDecodeError):
+            except (URLError, TimeoutError, json.JSONDecodeError) as exc:
+                stats["lastError"] = f"{type(exc).__name__}: {exc}"
                 if attempt < 2:
                     time.sleep(2 ** (attempt + 1))
                     continue
