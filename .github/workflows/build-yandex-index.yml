@@ -34,7 +34,7 @@ jobs:
         run: python scripts/build_fk_censor_catalog.py
 
       - name: Search candidate lyrics
-        run: python scripts/search_fk_censor_lyrics.py
+        run: python scripts/search_fk_censor_lyrics.py --all
 
       - name: Commit catalog, audit and lyric search
         run: |
