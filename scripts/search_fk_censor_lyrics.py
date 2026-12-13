@@ -56,6 +56,7 @@ def main() -> None:
     parser.add_argument("--query", action="append", default=None, help="Lyric fragment; repeat for alternatives.")
     parser.add_argument("--duration-ms", type=int, default=155000)
     parser.add_argument("--tolerance-ms", type=int, default=5000)
+    parser.add_argument("--all", action="store_true", help="Search every catalog entry that has a lyric file.")
     args = parser.parse_args()
 
     if not CATALOG.exists():
@@ -63,15 +64,19 @@ def main() -> None:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     rows = [
         row for row in catalog.get("tracks", [])
-        if isinstance(row.get("durationMs"), (int, float))
-        and abs(int(row["durationMs"]) - args.duration_ms) <= args.tolerance_ms
+        if row.get("lyricsUrl") and (
+            args.all or (
+                isinstance(row.get("durationMs"), (int, float))
+                and abs(int(row["durationMs"]) - args.duration_ms) <= args.tolerance_ms
+            )
+        )
     ]
     queries = args.query or DEFAULT_QUERIES
     normalized_queries = {q: normalize(q) for q in queries if normalize(q)}
     print(f"Searching lyrics for {len(rows)} tracks; {len(normalized_queries)} query fragments.", flush=True)
 
     results = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         for item in pool.map(fetch_lyrics, rows):
             row = next((r for r in rows if r.get("id") == item.get("id")), {})
             if item["status"] != "ok":
@@ -99,8 +104,9 @@ def main() -> None:
 
     output = {
         "schemaVersion": 1,
-        "durationMs": args.duration_ms,
-        "toleranceMs": args.tolerance_ms,
+        "durationMs": None if args.all else args.duration_ms,
+        "toleranceMs": None if args.all else args.tolerance_ms,
+        "allCatalogLyrics": args.all,
         "queries": list(normalized_queries),
         "candidateCount": len(rows),
         "matches": [r for r in results if r["status"] == "lyric_match"],
