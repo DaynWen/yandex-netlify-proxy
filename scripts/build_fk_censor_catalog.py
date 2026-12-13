@@ -284,10 +284,50 @@ def make_report(rows: list[dict[str, Any]], group_count: int, source_fingerprint
     return "\n".join(lines)
 
 
+def apply_yandex_metadata(rows: list[dict[str, Any]]) -> dict[str, int]:
+    metadata_path = ROOT / "fk-censor-yandex-metadata.json"
+    stats = {"recordsAvailable": 0, "titlesFilled": 0, "artistsFilled": 0, "albumsAdded": 0}
+    if not metadata_path.exists():
+        return stats
+    payload = json.loads(metadata_path.read_text(encoding="utf-8"))
+    metadata = payload.get("tracks", {})
+    if not isinstance(metadata, dict):
+        return stats
+
+    by_id = {row["id"]: row for row in rows}
+    for track_id, item in metadata.items():
+        row = by_id.get(str(track_id))
+        if row is None or not isinstance(item, dict):
+            continue
+        stats["recordsAvailable"] += 1
+        if not row.get("title") and isinstance(item.get("title"), str) and item["title"].strip():
+            row["title"] = item["title"].strip()
+            stats["titlesFilled"] += 1
+        if not row.get("artists") and item.get("artists"):
+            row["artists"] = clean_names(item["artists"])
+            if row["artists"]:
+                stats["artistsFilled"] += 1
+        for album_title in item.get("albumTitles", []):
+            if isinstance(album_title, str) and album_title.strip() and album_title.strip() not in row["albumTitles"]:
+                row["albumTitles"].append(album_title.strip())
+                stats["albumsAdded"] += 1
+        for album_id in item.get("albumIds", []):
+            album_id = id_string(album_id)
+            if album_id and album_id not in row["albumIds"]:
+                row["albumIds"].append(album_id)
+        duration = item.get("durationMs")
+        if row.get("durationMs") is None and isinstance(duration, (int, float)) and duration > 0:
+            row["durationMs"] = int(duration)
+        if "yandex_music.public_api" not in row["metadataSource"]:
+            row["metadataSource"].append("yandex_music.public_api")
+    return stats
+
+
 def main() -> None:
     print("Downloading FkCensorData index...", flush=True)
     data = download_index()
     rows, group_count = build_catalog(data)
+    yandex_enrichment = apply_yandex_metadata(rows)
     source_fingerprint = hashlib.sha256(
         json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     ).hexdigest()
@@ -304,6 +344,7 @@ def main() -> None:
         "source": SOURCE_URL,
         "sourceSha256": source_fingerprint,
         "totalAudioIds": len(rows),
+        "metadataEnrichment": yandex_enrichment,
         "tracks": rows,
     }
     unresolved = [row for row in rows if not (row["title"] and row["artists"])]
@@ -338,6 +379,9 @@ def main() -> None:
         "\n\n## Metadata audit\n\n"
         f"- Records missing title or artist: **{len(unresolved)}**\n"
         f"- Records with linked lyric files: **{tracks_with_lyrics}**\n"
+        f"- Local Yandex metadata records available: **{yandex_enrichment['recordsAvailable']}**\n"
+        f"- Additional titles filled: **{yandex_enrichment['titlesFilled']}**; artists filled: **{yandex_enrichment['artistsFilled']}**\n"
+        f"- Additional album links: **{yandex_enrichment['albumsAdded']}**\n"
         f"- Duration-only candidates around 2:35 (150–160 sec): **{len(candidates)}**\n"
 
         "- Duration candidates are not verified matches.\n"
