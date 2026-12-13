@@ -19,6 +19,10 @@ MIN_AUDIO_IDS = 3000
 ROOT = Path(__file__).resolve().parents[1]
 OUT_JSON = ROOT / "fk-censor-catalog.json"
 OUT_REPORT = ROOT / "fk-censor-report.md"
+OUT_UNRESOLVED = ROOT / "fk-censor-unresolved.json"
+OUT_CANDIDATES = ROOT / "fk-censor-155s-candidates.json"
+TARGET_DURATION_MS = 155000
+TARGET_TOLERANCE_MS = 5000
 
 
 def download_index() -> dict[str, Any]:
@@ -295,9 +299,41 @@ def main() -> None:
         "totalAudioIds": len(rows),
         "tracks": rows,
     }
-    OUT_JSON.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    OUT_REPORT.write_text(make_report(rows, group_count, source_fingerprint), encoding="utf-8")
-    print(f"Wrote {OUT_JSON.name} and {OUT_REPORT.name}.", flush=True)
+    unresolved = [row for row in rows if not (row["title"] and row["artists"])]
+    candidates = [
+        row for row in rows
+        if isinstance(row.get("durationMs"), (int, float))
+        and abs(int(row["durationMs"]) - TARGET_DURATION_MS) <= TARGET_TOLERANCE_MS
+    ]
+    audit = {
+        "schemaVersion": 1,
+        "sourceSha256": source_fingerprint,
+        "description": "Records missing title or artist. No metadata is guessed.",
+        "count": len(unresolved),
+        "tracks": unresolved,
+    }
+    candidate_data = {
+        "schemaVersion": 1,
+        "targetDurationMs": TARGET_DURATION_MS,
+        "toleranceMs": TARGET_TOLERANCE_MS,
+        "sourceSha256": source_fingerprint,
+        "description": "Duration-only candidates for verification; these are NOT confirmed matches.",
+        "count": len(candidates),
+        "tracks": sorted(candidates, key=lambda row: abs(int(row["durationMs"]) - TARGET_DURATION_MS)),
+    }
+
+    OUT_JSON.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    OUT_UNRESOLVED.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    OUT_CANDIDATES.write_text(json.dumps(candidate_data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    report = make_report(rows, group_count, source_fingerprint)
+    report += (
+        "\\n\\n## Metadata audit\\n\\n"
+        f"- Records missing title or artist: **{len(unresolved)}**\\n"
+        f"- Duration-only candidates around 2:35 (150–160 sec): **{len(candidates)}**\\n"
+        "- Duration candidates are not verified matches.\\n"
+    )
+    OUT_REPORT.write_text(report, encoding="utf-8")
+    print(f"Wrote catalog, report, {len(unresolved)} unresolved rows and {len(candidates)} duration candidates.", flush=True)
 
 
 if __name__ == "__main__":
