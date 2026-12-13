@@ -160,23 +160,29 @@ def enrich_yandex_metadata(rows: list[dict[str, Any]]) -> dict[str, int]:
             method="POST",
         )
         payload = None
-        for attempt in range(4):
+        batch_failed = False
+        for attempt in range(3):
             try:
-                with urllib.request.urlopen(request, timeout=25) as response:
+                with urllib.request.urlopen(request, timeout=12) as response:
                     payload = json.loads(response.read().decode("utf-8"))
                 break
             except HTTPError as exc:
-                if exc.code in (429, 500, 502, 503, 504) and attempt < 3:
+                if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
                     time.sleep(2 ** (attempt + 1))
                     continue
                 stats["failedBatches"] += 1
+                batch_failed = True
                 break
             except (URLError, TimeoutError, json.JSONDecodeError):
-                if attempt < 3:
+                if attempt < 2:
                     time.sleep(2 ** (attempt + 1))
                     continue
                 stats["failedBatches"] += 1
+                batch_failed = True
                 break
+
+        if batch_failed:
+            break
 
         if isinstance(payload, dict) and isinstance(payload.get("result"), list):
             stats["requestedIds"] += len(batch)
