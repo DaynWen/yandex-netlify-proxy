@@ -3,10 +3,10 @@
 - Source: https://raw.githubusercontent.com/fcensor-data/FkCensorData/main/list_v2.json
 - Source SHA-256: `df63d5de8475130f4e8c18058b52e041ec282f3a35ec86d9322e488a8b8af2fe`
 - Total unique audio IDs: **3306**
-- Records with title: **372**
-- Records with artist: **348**
-- Records linked to album: **731**
-- Records with both title and artist: **344**
+- Records with title: **3279**
+- Records with artist: **3280**
+- Records linked to album: **3259**
+- Records with both title and artist: **3279**
 - Storage groups: **23**
 
 ## Distribution by storage
@@ -41,31 +41,31 @@
 
 | Audio ID | Storage | Title | Artists | Album | Duration ms |
 |---|---|---|---|---|---:|
-| 592389 | FkCensorData_22 | — | — | — | 199636 |
-| 672687 | FkCensorData_21 | — | — | — | 216320 |
-| 739030 | FkCensorData_19 | — | — | — | 226717 |
-| 953085 | FkCensorData_21 | — | — | — | 190659 |
-| 1944599 | FkCensorData_22 | — | — | — | 200853 |
-| 3819018 | FkCensorData_20 | — | — | — | 361169 |
-| 5405502 | FkCensorData_15 | — | — | — | 234146 |
-| 9285156 | FkCensorData_14 | — | — | — | 217973 |
-| 10485385 | FkCensorData_19 | — | — | — | 217227 |
-| 14659035 | FkCensorData_12 | — | — | — | 183667 |
-| 14659040 | FkCensorData_18 | — | — | — | 259945 |
-| 17198343 | FkCensorData_07 | — | — | — | — |
-| 17198411 | FkCensorData_05 | — | — | — | — |
-| 17198952 | FkCensorData_14 | — | — | — | 157280 |
-| 17902234 | FkCensorData_21 | — | — | — | 189440 |
-| 17926956 | FkCensorData_14 | — | — | — | 269087 |
-| 19014032 | FkCensorData_22 | — | — | — | 281964 |
-| 21220262 | FkCensorData_05 | — | — | — | — |
-| 21287095 | FkCensorData_07 | — | — | — | — |
-| 21287097 | FkCensorData_22 | — | — | — | 189013 |
-| 21287099 | FkCensorData_06 | — | — | — | — |
-| 21926766 | FkCensorData_20 | — | — | — | 201360 |
-| 22020621 | FkCensorData_21 | — | — | — | 176601 |
-| 23090233 | FkCensorData_15 | — | — | — | 206671 |
-| 23090234 | FkCensorData_15 | — | — | — | 176932 |
+| 153931057 | FkCensorData_11 | — | — | — | 151484 |
+| 154026487 | FkCensorData_11 | — | — | — | 207804 |
+| 154026488 | FkCensorData_11 | — | — | — | 124082 |
+| 154026489 | FkCensorData_11 | — | — | — | 131500 |
+| 154026490 | FkCensorData_11 | — | — | — | 137352 |
+| 154026491 | FkCensorData_11 | — | — | — | 157074 |
+| 154026492 | FkCensorData_11 | — | — | — | 150674 |
+| 154026493 | FkCensorData_11 | — | — | — | 342674 |
+| 154172393 | FkCensorData_21 | — | — | — | 154752 |
+| 154262607 | FkCensorData_19 | — | — | — | 122694 |
+| 154295526 | FkCensorData_22 | — | — | — | 98328 |
+| 154726087 | FkCensorData_21 | — | — | — | 205558 |
+| 154930119 | FkCensorData_20 | — | — | — | 86282 |
+| 154930132 | FkCensorData_20 | — | — | — | 89553 |
+| 155025088 | FkCensorData_11 | — | Clonnex | — | — |
+| 155104794 | FkCensorData_13 | — | — | — | 90813 |
+| 155807913 | FkCensorData_01 | — | — | — | — |
+| 155869273 | FkCensorData_21 | — | — | — | 143833 |
+| 156128394 | FkCensorData_17 | — | — | — | 206028 |
+| 156467847 | FkCensorData_20 | — | — | — | 136046 |
+| 156901079 | FkCensorData_19 | — | — | — | 126604 |
+| 157343141 | FkCensorData_19 | — | — | — | 113502 |
+| 157367844 | FkCensorData_13 | — | — | — | 157269 |
+| 157788755 | FkCensorData_20 | — | — | — | 201143 |
+| 157867380 | FkCensorData_22 | — | — | — | 135471 |
 
 ## Interpretation notes
 
@@ -77,10 +77,10 @@
 
 ## Metadata audit
 
-- Records missing title or artist: **2962**
+- Records missing title or artist: **27**
 - Records with linked lyric files: **1460**
-- Local Yandex metadata records available: **0**
-- Additional titles filled: **0**; artists filled: **0**
-- Additional album links: **0**
-- Duration-only candidates around 2:35 (150–160 sec): **146**
+- Local Yandex metadata records available: **2960**
+- Additional titles filled: **2907**; artists filled: **2932**
+- Additional album links: **2926**
+- Duration-only candidates around 2:35 (150–160 sec): **246**
 - Duration candidates are not verified matches.
