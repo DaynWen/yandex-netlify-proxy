@@ -79,5 +79,8 @@
 
 - Records missing title or artist: **2962**
 - Records with linked lyric files: **1460**
+- Local Yandex metadata records available: **0**
+- Additional titles filled: **0**; artists filled: **0**
+- Additional album links: **0**
 - Duration-only candidates around 2:35 (150–160 sec): **146**
 - Duration candidates are not verified matches.

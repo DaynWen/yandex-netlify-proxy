@@ -3,6 +3,12 @@
   "source": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/main/list_v2.json",
   "sourceSha256": "df63d5de8475130f4e8c18058b52e041ec282f3a35ec86d9322e488a8b8af2fe",
   "totalAudioIds": 3306,
+  "metadataEnrichment": {
+    "recordsAvailable": 0,
+    "titlesFilled": 0,
+    "artistsFilled": 0,
+    "albumsAdded": 0
+  },
   "tracks": [
     {
       "id": "592389",
