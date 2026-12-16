@@ -1,8 +1,8 @@
 # FkCensorData catalog report
 
 - Source: https://raw.githubusercontent.com/fcensor-data/FkCensorData/main/list_v2.json
-- Source SHA-256: `df63d5de8475130f4e8c18058b52e041ec282f3a35ec86d9322e488a8b8af2fe`
-- Total unique audio IDs: **3306**
+- Source SHA-256: `da890c692b9ec1f3906e571d88190f6e34c914f9cee431a304927e2412c1079a`
+- Total unique audio IDs: **3307**
 - Records with title: **3279**
 - Records with artist: **3280**
 - Records linked to album: **3259**
@@ -35,12 +35,13 @@
 | FkCensorData_20 | 133 |
 | FkCensorData_21 | 135 |
 | FkCensorData_22 | 205 |
-| FkCensorData_23 | 15 |
+| FkCensorData_23 | 16 |
 
 ## Examples with incomplete metadata
 
 | Audio ID | Storage | Title | Artists | Album | Duration ms |
 |---|---|---|---|---|---:|
+| 116282135 | FkCensorData_23 | — | — | — | 148747 |
 | 153931057 | FkCensorData_11 | — | — | — | 151484 |
 | 154026487 | FkCensorData_11 | — | — | — | 207804 |
 | 154026488 | FkCensorData_11 | — | — | — | 124082 |
@@ -62,10 +63,9 @@
 | 156128394 | FkCensorData_17 | — | — | — | 206028 |
 | 156467847 | FkCensorData_20 | — | — | — | 136046 |
 | 156901079 | FkCensorData_19 | — | — | — | 126604 |
-| 157343141 | FkCensorData_19 | — | — | — | 113502 |
+| 157343141 | FkCensorData_19 | — | — | — | 113847 |
 | 157367844 | FkCensorData_13 | — | — | — | 157269 |
 | 157788755 | FkCensorData_20 | — | — | — | 201143 |
-| 157867380 | FkCensorData_22 | — | — | — | 135471 |
 
 ## Interpretation notes
 
@@ -77,8 +77,8 @@
 
 ## Metadata audit
 
-- Records missing title or artist: **27**
-- Records with linked lyric files: **1460**
+- Records missing title or artist: **28**
+- Records with linked lyric files: **1461**
 - Local Yandex metadata records available: **2960**
 - Additional titles filled: **2907**; artists filled: **2932**
 - Additional album links: **2926**
