@@ -1,11 +1,11 @@
 # FkCensorData catalog report
 
 - Source: https://raw.githubusercontent.com/fcensor-data/FkCensorData/main/list_v2.json
-- Source SHA-256: `da890c692b9ec1f3906e571d88190f6e34c914f9cee431a304927e2412c1079a`
-- Total unique audio IDs: **3307**
+- Source SHA-256: `26e6dadbc5365e6eaa4c3408d67edc0307d52c389a3ce10b0e72e77a4193afa7`
+- Total unique audio IDs: **3462**
 - Records with title: **3279**
 - Records with artist: **3280**
-- Records linked to album: **3259**
+- Records linked to album: **3260**
 - Records with both title and artist: **3279**
 - Storage groups: **23**
 
@@ -35,37 +35,37 @@
 | FkCensorData_20 | 133 |
 | FkCensorData_21 | 135 |
 | FkCensorData_22 | 205 |
-| FkCensorData_23 | 16 |
+| FkCensorData_23 | 171 |
 
 ## Examples with incomplete metadata
 
 | Audio ID | Storage | Title | Artists | Album | Duration ms |
 |---|---|---|---|---|---:|
-| 116282135 | FkCensorData_23 | — | — | — | 148747 |
-| 153931057 | FkCensorData_11 | — | — | — | 151484 |
-| 154026487 | FkCensorData_11 | — | — | — | 207804 |
-| 154026488 | FkCensorData_11 | — | — | — | 124082 |
-| 154026489 | FkCensorData_11 | — | — | — | 131500 |
-| 154026490 | FkCensorData_11 | — | — | — | 137352 |
-| 154026491 | FkCensorData_11 | — | — | — | 157074 |
-| 154026492 | FkCensorData_11 | — | — | — | 150674 |
-| 154026493 | FkCensorData_11 | — | — | — | 342674 |
-| 154172393 | FkCensorData_21 | — | — | — | 154752 |
-| 154262607 | FkCensorData_19 | — | — | — | 122694 |
-| 154295526 | FkCensorData_22 | — | — | — | 98328 |
-| 154726087 | FkCensorData_21 | — | — | — | 205558 |
-| 154930119 | FkCensorData_20 | — | — | — | 86282 |
-| 154930132 | FkCensorData_20 | — | — | — | 89553 |
-| 155025088 | FkCensorData_11 | — | Clonnex | — | — |
-| 155104794 | FkCensorData_13 | — | — | — | 90813 |
-| 155807913 | FkCensorData_01 | — | — | — | — |
-| 155869273 | FkCensorData_21 | — | — | — | 143833 |
-| 156128394 | FkCensorData_17 | — | — | — | 206028 |
-| 156467847 | FkCensorData_20 | — | — | — | 136046 |
-| 156901079 | FkCensorData_19 | — | — | — | 126604 |
-| 157343141 | FkCensorData_19 | — | — | — | 113847 |
-| 157367844 | FkCensorData_13 | — | — | — | 157269 |
-| 157788755 | FkCensorData_20 | — | — | — | 201143 |
+| 27317244 | FkCensorData_23 | — | — | — | 159126 |
+| 27323616 | FkCensorData_23 | — | — | — | 283533 |
+| 29508083 | FkCensorData_23 | — | — | — | 160026 |
+| 35899923 | FkCensorData_23 | — | — | — | 246000 |
+| 36142283 | FkCensorData_23 | — | — | — | 100293 |
+| 36986549 | FkCensorData_23 | — | — | — | 166870 |
+| 37180433 | FkCensorData_23 | — | — | — | 151255 |
+| 37388831 | FkCensorData_23 | — | — | — | 279902 |
+| 40038191 | FkCensorData_23 | — | — | — | 179560 |
+| 41900824 | FkCensorData_23 | — | — | — | 243856 |
+| 43055539 | FkCensorData_23 | — | — | — | 256052 |
+| 44805783 | FkCensorData_23 | — | — | — | 155713 |
+| 46489657 | FkCensorData_23 | — | — | — | 144493 |
+| 46844311 | FkCensorData_23 | — | — | — | 9300 |
+| 46950235 | FkCensorData_23 | — | — | — | 123925 |
+| 46965245 | FkCensorData_23 | — | — | — | 178376 |
+| 47550268 | FkCensorData_23 | — | — | — | 113477 |
+| 48591467 | FkCensorData_23 | — | — | — | 198391 |
+| 48591836 | FkCensorData_23 | — | — | — | 319091 |
+| 48592155 | FkCensorData_23 | — | — | — | 220079 |
+| 50571452 | FkCensorData_23 | — | — | — | 180140 |
+| 50571459 | FkCensorData_23 | — | — | — | 233251 |
+| 52033774 | FkCensorData_23 | — | — | — | 200133 |
+| 53151394 | FkCensorData_23 | — | — | — | 230060 |
+| 53582334 | FkCensorData_23 | — | — | — | 215249 |
 
 ## Interpretation notes
 
@@ -77,10 +77,10 @@
 
 ## Metadata audit
 
-- Records missing title or artist: **28**
-- Records with linked lyric files: **1461**
+- Records missing title or artist: **183**
+- Records with linked lyric files: **1595**
 - Local Yandex metadata records available: **2960**
 - Additional titles filled: **2907**; artists filled: **2932**
 - Additional album links: **2926**
-- Duration-only candidates around 2:35 (150–160 sec): **246**
+- Duration-only candidates around 2:35 (150–160 sec): **260**
 - Duration candidates are not verified matches.

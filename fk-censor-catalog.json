@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/main/list_v2.json",
-  "sourceSha256": "da890c692b9ec1f3906e571d88190f6e34c914f9cee431a304927e2412c1079a",
-  "totalAudioIds": 3307,
+  "sourceSha256": "26e6dadbc5365e6eaa4c3408d67edc0307d52c389a3ce10b0e72e77a4193afa7",
+  "totalAudioIds": 3462,
   "metadataEnrichment": {
     "recordsAvailable": 2960,
     "titlesFilled": 2907,
@@ -1452,6 +1452,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/27317243.txt?v=1795885583"
     },
     {
+      "id": "27317244",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 159126,
+      "version": 1797965482,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/27317244?v=1797965482",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/27317244.lrc?v=1797965482"
+    },
+    {
       "id": "27317245",
       "storage": "FkCensorData_08",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_08/refs/heads/main/tracks/%%",
@@ -1886,6 +1901,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/27323608.lrc?v=1795604035"
+    },
+    {
+      "id": "27323616",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 283533,
+      "version": 1797965465,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/27323616?v=1797965465",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/27323616.txt?v=1797965465"
     },
     {
       "id": "27737513",
@@ -2364,6 +2394,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "29508083",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 160026,
+      "version": 1797965419,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/29508083?v=1797965419",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/29508083.lrc?v=1797965419"
     },
     {
       "id": "29720937",
@@ -3600,8 +3645,8 @@
       "id": "34972337",
       "storage": "FkCensorData_14",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/%%",
-      "durationMs": 195860,
-      "version": 1795895055,
+      "durationMs": 200650,
+      "version": 1797965443,
       "title": "Монетка",
       "artists": [
         "ЛСП"
@@ -3619,7 +3664,7 @@
           "position": 2
         }
       ],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/34972337?v=1795895055",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/34972337?v=1797965443",
       "metadataSource": [
         "album.volumes",
         "yandex_music.public_api"
@@ -4564,6 +4609,21 @@
       ]
     },
     {
+      "id": "35899923",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 246000,
+      "version": 1797965410,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/35899923?v=1797965410",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/35899923.lrc?v=1797965410"
+    },
+    {
       "id": "35903401",
       "storage": "FkCensorData_21",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/%%",
@@ -5110,6 +5170,20 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "36142283",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 100293,
+      "version": 1797965481,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/36142283?v=1797965481",
+      "metadataSource": []
     },
     {
       "id": "36142286",
@@ -6137,6 +6211,21 @@
       ]
     },
     {
+      "id": "36986549",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 166870,
+      "version": 1797965472,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/36986549?v=1797965472",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36986549.lrc?v=1797965472"
+    },
+    {
       "id": "37120836",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
@@ -6184,6 +6273,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/37120872.lrc?v=1796668367"
+    },
+    {
+      "id": "37180433",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 151255,
+      "version": 1797965409,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/37180433?v=1797965409",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/37180433.lrc?v=1797965409"
     },
     {
       "id": "37180869",
@@ -6271,6 +6375,21 @@
         "tracks.artists",
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "37388831",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 279902,
+      "version": 1797965455,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/37388831?v=1797965455",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/37388831.txt?v=1797965455"
     },
     {
       "id": "37847969",
@@ -8169,6 +8288,21 @@
       ]
     },
     {
+      "id": "40038191",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 179560,
+      "version": 1797965430,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/40038191?v=1797965430",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/40038191.lrc?v=1797965430"
+    },
+    {
       "id": "40254858",
       "storage": "FkCensorData_06",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_06/refs/heads/main/tracks/%%",
@@ -8240,8 +8374,8 @@
       "id": "40344332",
       "storage": "FkCensorData_19",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/%%",
-      "durationMs": 351843,
-      "version": 1796668305,
+      "durationMs": 353800,
+      "version": 1797965473,
       "title": "На восходе",
       "artists": [
         "Триагрутрика",
@@ -8254,7 +8388,7 @@
         "482138"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/40344332?v=1796668305",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/40344332?v=1797965473",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -9124,6 +9258,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "41900824",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 243856,
+      "version": 1797965469,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/41900824?v=1797965469",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/41900824.lrc?v=1797965469"
     },
     {
       "id": "41900827",
@@ -10197,6 +10346,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/43052022.lrc?v=1796668482"
     },
     {
+      "id": "43055539",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 256052,
+      "version": 1797965444,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/43055539?v=1797965444",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/43055539.lrc?v=1797965444"
+    },
+    {
       "id": "43204417",
       "storage": "FkCensorData_12",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/%%",
@@ -10851,6 +11015,20 @@
         "tracks.artists",
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "44805783",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 155713,
+      "version": 1797965449,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/44805783?v=1797965449",
+      "metadataSource": []
     },
     {
       "id": "44880617",
@@ -12194,6 +12372,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/45930706.lrc?v=1796488867"
     },
     {
+      "id": "46489657",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 144493,
+      "version": 1797965411,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/46489657?v=1797965411",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/46489657.lrc?v=1797965411"
+    },
+    {
       "id": "46489962",
       "storage": "FkCensorData_22",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_22/refs/heads/main/tracks/%%",
@@ -12262,6 +12455,20 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/46839202.txt?v=1796672516"
+    },
+    {
+      "id": "46844311",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 9300,
+      "version": 1797965448,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/46844311?v=1797965448",
+      "metadataSource": []
     },
     {
       "id": "46844312",
@@ -12463,6 +12670,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/46948485.lrc?v=1796253659"
     },
     {
+      "id": "46950235",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 123925,
+      "version": 1797965434,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/46950235?v=1797965434",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/46950235.lrc?v=1797965434"
+    },
+    {
       "id": "46951657",
       "storage": "FkCensorData_17",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/%%",
@@ -12531,6 +12753,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/46951823.lrc?v=1795893360"
+    },
+    {
+      "id": "46965245",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 178376,
+      "version": 1797965451,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/46965245?v=1797965451",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/46965245.lrc?v=1797965451"
     },
     {
       "id": "47259519",
@@ -12694,6 +12931,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/47549990.lrc?v=1796255129"
+    },
+    {
+      "id": "47550268",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 113477,
+      "version": 1797965405,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/47550268?v=1797965405",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/47550268.lrc?v=1797965405"
     },
     {
       "id": "47684225",
@@ -13086,6 +13338,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "48591467",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 198391,
+      "version": 1797965476,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/48591467?v=1797965476",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/48591467.lrc?v=1797965476"
     },
     {
       "id": "48591477",
@@ -13766,6 +14033,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/48591809.lrc?v=1795901229"
     },
     {
+      "id": "48591836",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 319091,
+      "version": 1797965478,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/48591836?v=1797965478",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/48591836.lrc?v=1797965478"
+    },
+    {
       "id": "48591851",
       "storage": "FkCensorData_14",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/%%",
@@ -14362,6 +14644,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/48592150.lrc?v=1796489223"
+    },
+    {
+      "id": "48592155",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 220079,
+      "version": 1797965471,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/48592155?v=1797965471",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/48592155.lrc?v=1797965471"
     },
     {
       "id": "48592161",
@@ -16663,6 +16960,35 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/50571451.lrc?v=1795895080"
     },
     {
+      "id": "50571452",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 180140,
+      "version": 1797965462,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/50571452?v=1797965462",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/50571452.txt?v=1797965462"
+    },
+    {
+      "id": "50571459",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 233251,
+      "version": 1797965482,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/50571459?v=1797965482",
+      "metadataSource": []
+    },
+    {
       "id": "50571460",
       "storage": "FkCensorData_22",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_22/refs/heads/main/tracks/%%",
@@ -17828,6 +18154,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/51998064.lrc?v=1796089011"
     },
     {
+      "id": "52033774",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 200133,
+      "version": 1797965458,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/52033774?v=1797965458",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/52033774.lrc?v=1797965458"
+    },
+    {
       "id": "52397208",
       "storage": "FkCensorData_08",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_08/refs/heads/main/tracks/%%",
@@ -18078,6 +18419,20 @@
       ]
     },
     {
+      "id": "53151394",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 230060,
+      "version": 1797965407,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/53151394?v=1797965407",
+      "metadataSource": []
+    },
+    {
       "id": "53223217",
       "storage": "FkCensorData_07",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_07/refs/heads/main/tracks/%%",
@@ -18169,6 +18524,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/53582330.txt?v=1796089011"
+    },
+    {
+      "id": "53582334",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 215249,
+      "version": 1797965443,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/53582334?v=1797965443",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/53582334.txt?v=1797965443"
     },
     {
       "id": "53582338",
@@ -18681,6 +19051,21 @@
       ]
     },
     {
+      "id": "53921810",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 286743,
+      "version": 1797965477,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/53921810?v=1797965477",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/53921810.lrc?v=1797965477"
+    },
+    {
       "id": "54101941",
       "storage": "FkCensorData_17",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/%%",
@@ -18773,6 +19158,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/54532129.lrc?v=1795018697"
+    },
+    {
+      "id": "54654706",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 154807,
+      "version": 1797965454,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/54654706?v=1797965454",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/54654706.lrc?v=1797965454"
     },
     {
       "id": "54798445",
@@ -18871,7 +19271,7 @@
       "storage": "FkCensorData_21",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/%%",
       "durationMs": 233639,
-      "version": 1796668415,
+      "version": 1797965447,
       "title": "Антидепрессант",
       "artists": [
         "FIZICA"
@@ -18883,7 +19283,7 @@
         "8155164"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/55599744?v=1796668415",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/55599744?v=1797965447",
       "metadataSource": [
         "yandex_music.public_api"
       ]
@@ -18958,6 +19358,21 @@
       ]
     },
     {
+      "id": "56027279",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 183693,
+      "version": 1797965441,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/56027279?v=1797965441",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/56027279.lrc?v=1797965441"
+    },
+    {
       "id": "56251117",
       "storage": "FkCensorData_21",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/%%",
@@ -19001,6 +19416,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/56449346.lrc?v=1796836972"
+    },
+    {
+      "id": "56449368",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 163585,
+      "version": 1797965457,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/56449368?v=1797965457",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/56449368.lrc?v=1797965457"
     },
     {
       "id": "56513922",
@@ -19588,6 +20018,21 @@
       ]
     },
     {
+      "id": "57337790",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 199343,
+      "version": 1797965411,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/57337790?v=1797965411",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/57337790.lrc?v=1797965411"
+    },
+    {
       "id": "57340475",
       "storage": "FkCensorData_18",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%",
@@ -20136,6 +20581,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/59357625.lrc?v=1794846703"
     },
     {
+      "id": "59357745",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 221449,
+      "version": 1797965456,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/59357745?v=1797965456",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/59357745.lrc?v=1797965456"
+    },
+    {
       "id": "59367471",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
@@ -20440,6 +20900,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/59891179.txt?v=1794958588"
     },
     {
+      "id": "59933938",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 153051,
+      "version": 1797965420,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/59933938?v=1797965420",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/59933938.lrc?v=1797965420"
+    },
+    {
       "id": "59933939",
       "storage": "FkCensorData_10",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_10/refs/heads/main/tracks/%%",
@@ -20460,6 +20935,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "59933941",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 204042,
+      "version": 1797965420,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/59933941?v=1797965420",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/59933941.lrc?v=1797965420"
     },
     {
       "id": "59933949",
@@ -20485,6 +20975,21 @@
       ]
     },
     {
+      "id": "59933952",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 278198,
+      "version": 1797965446,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/59933952?v=1797965446",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/59933952.lrc?v=1797965446"
+    },
+    {
       "id": "59933954",
       "storage": "FkCensorData_04",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_04/refs/heads/main/tracks/%%",
@@ -20505,6 +21010,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "59933957",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 215171,
+      "version": 1797965473,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/59933957?v=1797965473",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/59933957.lrc?v=1797965473"
     },
     {
       "id": "59933958",
@@ -20892,6 +21412,48 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/60441408.lrc?v=1794846703"
+    },
+    {
+      "id": "60441412",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 67175,
+      "version": 1797965461,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/60441412?v=1797965461",
+      "metadataSource": []
+    },
+    {
+      "id": "60441416",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 184575,
+      "version": 1797965460,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/60441416?v=1797965460",
+      "metadataSource": []
+    },
+    {
+      "id": "60441422",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 217060,
+      "version": 1797965460,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/60441422?v=1797965460",
+      "metadataSource": []
     },
     {
       "id": "60441423",
@@ -22220,6 +22782,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/63607809.lrc?v=1794846703"
     },
     {
+      "id": "63733066",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 247176,
+      "version": 1797965414,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/63733066?v=1797965414",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/63733066.lrc?v=1797965414"
+    },
+    {
       "id": "63740136",
       "storage": "FkCensorData_10",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_10/refs/heads/main/tracks/%%",
@@ -22265,6 +22842,36 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/63740184.lrc?v=1796485496"
     },
     {
+      "id": "63860326",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 134191,
+      "version": 1797965466,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/63860326?v=1797965466",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/63860326.lrc?v=1797965466"
+    },
+    {
+      "id": "63921015",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 184250,
+      "version": 1797965409,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/63921015?v=1797965409",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/63921015.lrc?v=1797965409"
+    },
+    {
       "id": "63934931",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
@@ -22308,6 +22915,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "64208977",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 171600,
+      "version": 1797965471,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/64208977?v=1797965471",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/64208977.txt?v=1797965471"
     },
     {
       "id": "64238908",
@@ -22588,6 +23210,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/65721229.lrc?v=1795606008"
     },
     {
+      "id": "65774244",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 245110,
+      "version": 1797965410,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/65774244?v=1797965410",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/65774244.lrc?v=1797965410"
+    },
+    {
       "id": "65875047",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
@@ -22687,6 +23324,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/66242790.lrc?v=1796668358"
+    },
+    {
+      "id": "66315874",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 263158,
+      "version": 1797965462,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/66315874?v=1797965462",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/66315874.lrc?v=1797965462"
     },
     {
       "id": "66385375",
@@ -23333,6 +23985,21 @@
       ]
     },
     {
+      "id": "67304889",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 116053,
+      "version": 1797965435,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/67304889?v=1797965435",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/67304889.lrc?v=1797965435"
+    },
+    {
       "id": "67349423",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
@@ -23471,6 +24138,21 @@
       ]
     },
     {
+      "id": "67694245",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 218709,
+      "version": 1797965480,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/67694245?v=1797965480",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/67694245.lrc?v=1797965480"
+    },
+    {
       "id": "68015694",
       "storage": "FkCensorData_15",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/%%",
@@ -23493,6 +24175,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/68015694.lrc?v=1795953293"
+    },
+    {
+      "id": "68015710",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 150576,
+      "version": 1797965448,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/68015710?v=1797965448",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/68015710.lrc?v=1797965448"
     },
     {
       "id": "68039300",
@@ -25226,6 +25923,36 @@
       ]
     },
     {
+      "id": "73131626",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 198391,
+      "version": 1797965464,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/73131626?v=1797965464",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/73131626.lrc?v=1797965464"
+    },
+    {
+      "id": "73131629",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 174452,
+      "version": 1797965458,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/73131629?v=1797965458",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/73131629.lrc?v=1797965458"
+    },
+    {
       "id": "73131630",
       "storage": "FkCensorData_05",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_05/refs/heads/main/tracks/%%",
@@ -26205,6 +26932,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/75060624.lrc?v=1796084404"
     },
     {
+      "id": "75060625",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 239444,
+      "version": 1797965440,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/75060625?v=1797965440",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/75060625.lrc?v=1797965440"
+    },
+    {
       "id": "75077069",
       "storage": "FkCensorData_11",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/%%",
@@ -26315,6 +27057,31 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "75541921",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 171944,
+      "version": 1797965447,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [
+        "13274854"
+      ],
+      "albumPositions": [
+        {
+          "albumId": "13274854",
+          "volume": 1,
+          "position": 2
+        }
+      ],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/75541921?v=1797965447",
+      "metadataSource": [
+        "album.volumes"
+      ],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/75541921.lrc?v=1797965447"
     },
     {
       "id": "75541925",
@@ -27244,6 +28011,20 @@
       ]
     },
     {
+      "id": "78803018",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 218044,
+      "version": 1797965465,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/78803018?v=1797965465",
+      "metadataSource": []
+    },
+    {
       "id": "78871330",
       "storage": "FkCensorData_08",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_08/refs/heads/main/tracks/%%",
@@ -27264,6 +28045,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "79142131",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 148050,
+      "version": 1797965431,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/79142131?v=1797965431",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/79142131.lrc?v=1797965431"
     },
     {
       "id": "79173108",
@@ -27289,6 +28085,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/79173108.lrc?v=1796668492"
+    },
+    {
+      "id": "79338767",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 126502,
+      "version": 1797965432,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/79338767?v=1797965432",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/79338767.lrc?v=1797965432"
     },
     {
       "id": "79405420",
@@ -28695,6 +29506,21 @@
       ]
     },
     {
+      "id": "81747397",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 209072,
+      "version": 1797965412,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/81747397?v=1797965412",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/81747397.lrc?v=1797965412"
+    },
+    {
       "id": "81747400",
       "storage": "FkCensorData_13",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/%%",
@@ -28923,11 +29749,26 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/81936383.lrc?v=1796485829"
     },
     {
+      "id": "81936384",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 124413,
+      "version": 1797965417,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/81936384?v=1797965417",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/81936384.lrc?v=1797965417"
+    },
+    {
       "id": "81936387",
       "storage": "FkCensorData_03",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_03/refs/heads/main/tracks/%%",
-      "durationMs": 188230,
-      "version": null,
+      "durationMs": 188500,
+      "version": 1797965436,
       "title": "Старшие",
       "artists": [
         "OG Buda",
@@ -28940,10 +29781,26 @@
         "15237030"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_03/refs/heads/main/tracks/81936387",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_03/refs/heads/main/tracks/81936387?v=1797965436",
       "metadataSource": [
         "yandex_music.public_api"
-      ]
+      ],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/81936387.lrc?v=1797965436"
+    },
+    {
+      "id": "81936394",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 146797,
+      "version": 1797965440,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/81936394?v=1797965440",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/81936394.lrc?v=1797965440"
     },
     {
       "id": "81936397",
@@ -29656,6 +30513,21 @@
       ]
     },
     {
+      "id": "84397041",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 228598,
+      "version": 1797965452,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/84397041?v=1797965452",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/84397041.lrc?v=1797965452"
+    },
+    {
       "id": "84612897",
       "storage": "FkCensorData_17",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/%%",
@@ -29885,6 +30757,21 @@
       ]
     },
     {
+      "id": "85946941",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 158848,
+      "version": 1797965454,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/85946941?v=1797965454",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/85946941.lrc?v=1797965454"
+    },
+    {
       "id": "85971524",
       "storage": "FkCensorData_09",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_09/refs/heads/main/tracks/%%",
@@ -29906,6 +30793,35 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "85971526",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 118204,
+      "version": 1797965439,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/85971526?v=1797965439",
+      "metadataSource": []
+    },
+    {
+      "id": "85971530",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 182073,
+      "version": 1797965445,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/85971530?v=1797965445",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/85971530.lrc?v=1797965445"
     },
     {
       "id": "85971534",
@@ -29955,6 +30871,36 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/85971535.lrc?v=1794846703"
+    },
+    {
+      "id": "85971536",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 160026,
+      "version": 1797965445,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/85971536?v=1797965445",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/85971536.lrc?v=1797965445"
+    },
+    {
+      "id": "86018220",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 194514,
+      "version": 1797965433,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/86018220?v=1797965433",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/86018220.lrc?v=1797965433"
     },
     {
       "id": "86364227",
@@ -30070,6 +31016,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/86505331.lrc?v=1796840027"
+    },
+    {
+      "id": "86643839",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 101285,
+      "version": 1797965477,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/86643839?v=1797965477",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/86643839.lrc?v=1797965477"
     },
     {
       "id": "87117636",
@@ -30617,6 +31578,21 @@
       ]
     },
     {
+      "id": "90784041",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 99030,
+      "version": 1797965415,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/90784041?v=1797965415",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/90784041.lrc?v=1797965415"
+    },
+    {
       "id": "90841991",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
@@ -30804,8 +31780,8 @@
       "id": "91715693",
       "storage": "FkCensorData_11",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/%%",
-      "durationMs": 146567,
-      "version": null,
+      "durationMs": 144923,
+      "version": 1797965447,
       "title": "Я уёбываю в джаз",
       "artists": [
         "Кишлак"
@@ -30817,10 +31793,11 @@
         "18294397"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/91715693",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/91715693?v=1797965447",
       "metadataSource": [
         "yandex_music.public_api"
-      ]
+      ],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/91715693.lrc?v=1797965447"
     },
     {
       "id": "91779143",
@@ -30872,8 +31849,8 @@
       "id": "92075105",
       "storage": "FkCensorData_19",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/%%",
-      "durationMs": 131708,
-      "version": 1796668285,
+      "durationMs": 131704,
+      "version": 1797965450,
       "title": "psiblades",
       "artists": [
         "shadowraze",
@@ -30886,7 +31863,7 @@
         "18409279"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/92075105?v=1796668285",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/92075105?v=1797965450",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -31297,6 +32274,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "93453296",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 123037,
+      "version": 1797965474,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/93453296?v=1797965474",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/93453296.lrc?v=1797965474"
     },
     {
       "id": "93556487",
@@ -31716,6 +32708,36 @@
       ]
     },
     {
+      "id": "93864375",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 173917,
+      "version": 1797965484,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/93864375?v=1797965484",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/93864375.lrc?v=1797965484"
+    },
+    {
+      "id": "93877652",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 144893,
+      "version": 1797965437,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/93877652?v=1797965437",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/93877652.lrc?v=1797965437"
+    },
+    {
       "id": "93993701",
       "storage": "FkCensorData_12",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/%%",
@@ -31808,6 +32830,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/94958183.lrc?v=1796837602"
+    },
+    {
+      "id": "94970834",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 147168,
+      "version": 1797965407,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/94970834?v=1797965407",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/94970834.lrc?v=1797965407"
     },
     {
       "id": "95011123",
@@ -32083,6 +33120,35 @@
       ]
     },
     {
+      "id": "95724797",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 108774,
+      "version": 1797965416,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/95724797?v=1797965416",
+      "metadataSource": []
+    },
+    {
+      "id": "95866413",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 127451,
+      "version": 1797965422,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/95866413?v=1797965422",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/95866413.lrc?v=1797965422"
+    },
+    {
       "id": "96030475",
       "storage": "FkCensorData_20",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_20/refs/heads/main/tracks/%%",
@@ -32105,6 +33171,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/96030475.lrc?v=1796668378"
+    },
+    {
+      "id": "96153507",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 135210,
+      "version": 1797965413,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/96153507?v=1797965413",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/96153507.lrc?v=1797965413"
     },
     {
       "id": "96311469",
@@ -32312,6 +33393,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/96843950.lrc?v=1795911310"
+    },
+    {
+      "id": "96938546",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 122067,
+      "version": 1797965436,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/96938546?v=1797965436",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/96938546.lrc?v=1797965436"
     },
     {
       "id": "96941368",
@@ -32910,6 +34006,21 @@
       ]
     },
     {
+      "id": "99015596",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 219011,
+      "version": 1797965403,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/99015596?v=1797965403",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/99015596.txt?v=1797965403"
+    },
+    {
       "id": "99182056",
       "storage": "FkCensorData_20",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_20/refs/heads/main/tracks/%%",
@@ -33385,6 +34496,21 @@
       ]
     },
     {
+      "id": "103247539",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 141505,
+      "version": 1797965468,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/103247539?v=1797965468",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/103247539.lrc?v=1797965468"
+    },
+    {
       "id": "103247540",
       "storage": "FkCensorData_09",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_09/refs/heads/main/tracks/%%",
@@ -33434,8 +34560,8 @@
       "id": "103303171",
       "storage": "FkCensorData_07",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_07/refs/heads/main/tracks/%%",
-      "durationMs": 158770,
-      "version": null,
+      "durationMs": 158546,
+      "version": 1797965463,
       "title": "Котики",
       "artists": [
         "СМЫСЛА.net",
@@ -33448,10 +34574,11 @@
         "22081998"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_07/refs/heads/main/tracks/103303171",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_07/refs/heads/main/tracks/103303171?v=1797965463",
       "metadataSource": [
         "yandex_music.public_api"
-      ]
+      ],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/103303171.lrc?v=1797965463"
     },
     {
       "id": "103457320",
@@ -34256,6 +35383,20 @@
       ]
     },
     {
+      "id": "104242331",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 61138,
+      "version": 1797965428,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/104242331?v=1797965428",
+      "metadataSource": []
+    },
+    {
       "id": "104242332",
       "storage": "FkCensorData_03",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_03/refs/heads/main/tracks/%%",
@@ -34369,6 +35510,21 @@
       ]
     },
     {
+      "id": "104242341",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 174916,
+      "version": 1797965426,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/104242341?v=1797965426",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/104242341.lrc?v=1797965426"
+    },
+    {
       "id": "104242342",
       "storage": "FkCensorData_03",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_03/refs/heads/main/tracks/%%",
@@ -34413,6 +35569,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/104242343.lrc?v=1795891187"
+    },
+    {
+      "id": "104242344",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 135930,
+      "version": 1797965427,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/104242344?v=1797965427",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/104242344.lrc?v=1797965427"
     },
     {
       "id": "104242351",
@@ -34628,8 +35799,8 @@
       "id": "104429148",
       "storage": "FkCensorData_06",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_06/refs/heads/main/tracks/%%",
-      "durationMs": 180000,
-      "version": null,
+      "durationMs": 180036,
+      "version": 1797965457,
       "title": "Codeine",
       "artists": [
         "Паша Техник",
@@ -34642,10 +35813,11 @@
         "39550659"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_06/refs/heads/main/tracks/104429148",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_06/refs/heads/main/tracks/104429148?v=1797965457",
       "metadataSource": [
         "yandex_music.public_api"
-      ]
+      ],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/104429148.lrc?v=1797965457"
     },
     {
       "id": "104508866",
@@ -34669,6 +35841,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/104508866.lrc?v=1795089906"
+    },
+    {
+      "id": "104590138",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 174428,
+      "version": 1797965405,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/104590138?v=1797965405",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/104590138.lrc?v=1797965405"
     },
     {
       "id": "104666232",
@@ -35581,6 +36768,20 @@
       ]
     },
     {
+      "id": "105601591",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 207401,
+      "version": 1797965412,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/105601591?v=1797965412",
+      "metadataSource": []
+    },
+    {
       "id": "105630453",
       "storage": "FkCensorData_08",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_08/refs/heads/main/tracks/%%",
@@ -35873,6 +37074,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "106120895",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 149653,
+      "version": 1797965461,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/106120895?v=1797965461",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/106120895.lrc?v=1797965461"
     },
     {
       "id": "106123283",
@@ -37433,6 +38649,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/107367770.lrc?v=1796484699"
     },
     {
+      "id": "107449877",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 96874,
+      "version": 1797965430,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/107449877?v=1797965430",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/107449877.lrc?v=1797965430"
+    },
+    {
       "id": "107456239",
       "storage": "FkCensorData_22",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_22/refs/heads/main/tracks/%%",
@@ -37657,6 +38888,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "107778172",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 206588,
+      "version": 1797965457,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/107778172?v=1797965457",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/107778172.lrc?v=1797965457"
     },
     {
       "id": "107819456",
@@ -38271,6 +39517,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/108413219.lrc?v=1796675863"
     },
     {
+      "id": "108422079",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 112431,
+      "version": 1797965431,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/108422079?v=1797965431",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/108422079.lrc?v=1797965431"
+    },
+    {
       "id": "108422089",
       "storage": "FkCensorData_07",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_07/refs/heads/main/tracks/%%",
@@ -38655,6 +39916,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/108484228.lrc?v=1796668299"
+    },
+    {
+      "id": "108484231",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 124421,
+      "version": 1797965444,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/108484231?v=1797965444",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/108484231.lrc?v=1797965444"
     },
     {
       "id": "108485144",
@@ -39928,6 +41204,21 @@
       ]
     },
     {
+      "id": "109365799",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 142153,
+      "version": 1797965413,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/109365799?v=1797965413",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/109365799.lrc?v=1797965413"
+    },
+    {
       "id": "109584275",
       "storage": "FkCensorData_12",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/%%",
@@ -40361,6 +41652,21 @@
       ]
     },
     {
+      "id": "109996933",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 74031,
+      "version": 1797965470,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/109996933?v=1797965470",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/109996933.lrc?v=1797965470"
+    },
+    {
       "id": "109996934",
       "storage": "FkCensorData_03",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_03/refs/heads/main/tracks/%%",
@@ -40405,6 +41711,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "109996942",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 199993,
+      "version": 1797965466,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/109996942?v=1797965466",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/109996942.lrc?v=1797965466"
     },
     {
       "id": "109996944",
@@ -40724,6 +42045,21 @@
       ]
     },
     {
+      "id": "110263091",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 260049,
+      "version": 1797965484,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/110263091?v=1797965484",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/110263091.lrc?v=1797965484"
+    },
+    {
       "id": "110263522",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
@@ -40999,6 +42335,20 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "110796241",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 175589,
+      "version": 1797965473,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/110796241?v=1797965473",
+      "metadataSource": []
     },
     {
       "id": "110836439",
@@ -42046,6 +43396,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/111923527.lrc?v=1794959724"
     },
     {
+      "id": "111981322",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 128081,
+      "version": 1797965481,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/111981322?v=1797965481",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/111981322.lrc?v=1797965481"
+    },
+    {
       "id": "112035753",
       "storage": "FkCensorData_08",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_08/refs/heads/main/tracks/%%",
@@ -42202,6 +43567,20 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "112047072",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 154435,
+      "version": 1797965435,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/112047072?v=1797965435",
+      "metadataSource": []
     },
     {
       "id": "112047077",
@@ -42521,6 +43900,21 @@
       ]
     },
     {
+      "id": "112360791",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 264229,
+      "version": 1797965404,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/112360791?v=1797965404",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/112360791.txt?v=1797965404"
+    },
+    {
       "id": "112361079",
       "storage": "FkCensorData_18",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%",
@@ -42720,6 +44114,21 @@
       ]
     },
     {
+      "id": "112499895",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 123995,
+      "version": 1797965441,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/112499895?v=1797965441",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/112499895.lrc?v=1797965441"
+    },
+    {
       "id": "112499902",
       "storage": "FkCensorData_09",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_09/refs/heads/main/tracks/%%",
@@ -42741,6 +44150,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/112499902.lrc?v=1795901229"
+    },
+    {
+      "id": "112590216",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 164931,
+      "version": 1797965406,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/112590216?v=1797965406",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/112590216.lrc?v=1797965406"
     },
     {
       "id": "112679385",
@@ -43981,6 +45405,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/113691257.lrc?v=1796319414"
     },
     {
+      "id": "113720188",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 146286,
+      "version": 1797965434,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/113720188?v=1797965434",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/113720188.lrc?v=1797965434"
+    },
+    {
       "id": "113794371",
       "storage": "FkCensorData_14",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/%%",
@@ -44619,6 +46058,21 @@
       ]
     },
     {
+      "id": "114023363",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 120628,
+      "version": 1797965442,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/114023363?v=1797965442",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/114023363.lrc?v=1797965442"
+    },
+    {
       "id": "114084879",
       "storage": "FkCensorData_08",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_08/refs/heads/main/tracks/%%",
@@ -45118,6 +46572,20 @@
       ]
     },
     {
+      "id": "114612318",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 280938,
+      "version": 1797965438,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/114612318?v=1797965438",
+      "metadataSource": []
+    },
+    {
       "id": "114669358",
       "storage": "FkCensorData_19",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/%%",
@@ -45478,6 +46946,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/115131527.lrc?v=1794846703"
+    },
+    {
+      "id": "115240083",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 128888,
+      "version": 1797965429,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/115240083?v=1797965429",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/115240083.lrc?v=1797965429"
     },
     {
       "id": "115258952",
@@ -45976,6 +47459,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/115904997.lrc?v=1796488844"
     },
     {
+      "id": "115905001",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 146797,
+      "version": 1797965453,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/115905001?v=1797965453",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/115905001.lrc?v=1797965453"
+    },
+    {
       "id": "116086498",
       "storage": "FkCensorData_05",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_05/refs/heads/main/tracks/%%",
@@ -46170,6 +47668,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "116613002",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 157942,
+      "version": 1797965438,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/116613002?v=1797965438",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/116613002.lrc?v=1797965438"
     },
     {
       "id": "116649697",
@@ -46439,6 +47952,21 @@
       ]
     },
     {
+      "id": "116665949",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 123414,
+      "version": 1797965474,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/116665949?v=1797965474",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/116665949.lrc?v=1797965474"
+    },
+    {
       "id": "116728295",
       "storage": "FkCensorData_06",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_06/refs/heads/main/tracks/%%",
@@ -46505,6 +48033,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "117096693",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 225744,
+      "version": 1797965429,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/117096693?v=1797965429",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/117096693.lrc?v=1797965429"
     },
     {
       "id": "117131963",
@@ -46595,6 +48138,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "117219710",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 105628,
+      "version": 1797965403,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/117219710?v=1797965403",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/117219710.lrc?v=1797965403"
     },
     {
       "id": "117219711",
@@ -47409,6 +48967,21 @@
       ]
     },
     {
+      "id": "118192206",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 158119,
+      "version": 1797965416,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/118192206?v=1797965416",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/118192206.lrc?v=1797965416"
+    },
+    {
       "id": "118251363",
       "storage": "FkCensorData_10",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_10/refs/heads/main/tracks/%%",
@@ -48176,6 +49749,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/118618721.lrc?v=1796422083"
     },
     {
+      "id": "118663868",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 147029,
+      "version": 1797965478,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/118663868?v=1797965478",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/118663868.txt?v=1797965478"
+    },
+    {
       "id": "118663870",
       "storage": "FkCensorData_04",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_04/refs/heads/main/tracks/%%",
@@ -48268,6 +49856,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/118789629.lrc?v=1796139509"
     },
     {
+      "id": "118793117",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 158662,
+      "version": 1797965485,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/118793117?v=1797965485",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/118793117.lrc?v=1797965485"
+    },
+    {
       "id": "118841471",
       "storage": "FkCensorData_08",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_08/refs/heads/main/tracks/%%",
@@ -48335,6 +49938,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/118841476.lrc?v=1796332461"
+    },
+    {
+      "id": "118841478",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 193631,
+      "version": 1797965428,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/118841478?v=1797965428",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/118841478.lrc?v=1797965428"
     },
     {
       "id": "118841484",
@@ -49007,6 +50625,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/119280171.lrc?v=1795901229"
+    },
+    {
+      "id": "119280172",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 145984,
+      "version": 1797965424,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/119280172?v=1797965424",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/119280172.lrc?v=1797965424"
     },
     {
       "id": "119280173",
@@ -50191,6 +51824,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/119520453.txt?v=1796837623"
     },
     {
+      "id": "119520457",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 211879,
+      "version": 1797965464,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/119520457?v=1797965464",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/119520457.txt?v=1797965464"
+    },
+    {
       "id": "119520466",
       "storage": "FkCensorData_06",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_06/refs/heads/main/tracks/%%",
@@ -50821,8 +52469,8 @@
       "id": "119946332",
       "storage": "FkCensorData_06",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_06/refs/heads/main/tracks/%%",
-      "durationMs": 97970,
-      "version": null,
+      "durationMs": 97756,
+      "version": 1797965447,
       "title": "Гимн Шпаны",
       "artists": [
         "Lida_stream",
@@ -50839,10 +52487,11 @@
         "28508238"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_06/refs/heads/main/tracks/119946332",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_06/refs/heads/main/tracks/119946332?v=1797965447",
       "metadataSource": [
         "yandex_music.public_api"
-      ]
+      ],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/119946332.lrc?v=1797965447"
     },
     {
       "id": "120002920",
@@ -51589,6 +53238,21 @@
       ]
     },
     {
+      "id": "122938171",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 137247,
+      "version": 1797965432,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/122938171?v=1797965432",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/122938171.lrc?v=1797965432"
+    },
+    {
       "id": "122988102",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
@@ -51883,6 +53547,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/123382745.lrc?v=1794846703"
     },
     {
+      "id": "123454804",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 143430,
+      "version": 1797965417,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/123454804?v=1797965417",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/123454804.lrc?v=1797965417"
+    },
+    {
       "id": "123480352",
       "storage": "FkCensorData_14",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/%%",
@@ -52110,6 +53789,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "124032014",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 170762,
+      "version": 1797965467,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/124032014?v=1797965467",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/124032014.lrc?v=1797965467"
     },
     {
       "id": "124181017",
@@ -52757,6 +54451,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "125303498",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 97071,
+      "version": 1797965453,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/125303498?v=1797965453",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/125303498.lrc?v=1797965453"
     },
     {
       "id": "125338838",
@@ -53540,6 +55249,34 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/126242677.lrc?v=1796582846"
     },
     {
+      "id": "126242678",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 128993,
+      "version": 1797965424,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/126242678?v=1797965424",
+      "metadataSource": []
+    },
+    {
+      "id": "126242679",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 170667,
+      "version": 1797965475,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/126242679?v=1797965475",
+      "metadataSource": []
+    },
+    {
       "id": "126242681",
       "storage": "FkCensorData_18",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%",
@@ -53630,6 +55367,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/126749933.lrc?v=1796089011"
+    },
+    {
+      "id": "126802020",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 95318,
+      "version": 1797965450,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/126802020?v=1797965450",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/126802020.lrc?v=1797965450"
     },
     {
       "id": "126980903",
@@ -54705,6 +56457,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/130159416.lrc?v=1794846703"
+    },
+    {
+      "id": "130167027",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 126131,
+      "version": 1797965455,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/130167027?v=1797965455",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/130167027.lrc?v=1797965455"
     },
     {
       "id": "130169686",
@@ -56120,6 +57887,21 @@
       ]
     },
     {
+      "id": "131898075",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 213879,
+      "version": 1797965426,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/131898075?v=1797965426",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/131898075.lrc?v=1797965426"
+    },
+    {
       "id": "131898078",
       "storage": "FkCensorData_10",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_10/refs/heads/main/tracks/%%",
@@ -56211,6 +57993,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "131898096",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 266632,
+      "version": 1797965425,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/131898096?v=1797965425",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/131898096.lrc?v=1797965425"
     },
     {
       "id": "131898097",
@@ -57451,8 +59248,8 @@
       "id": "133174435",
       "storage": "FkCensorData_07",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_07/refs/heads/main/tracks/%%",
-      "durationMs": 139190,
-      "version": null,
+      "durationMs": 139250,
+      "version": 1797965457,
       "title": "Классика",
       "artists": [
         "Джон Гарик",
@@ -57465,7 +59262,7 @@
         "34102754"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_07/refs/heads/main/tracks/133174435",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_07/refs/heads/main/tracks/133174435?v=1797965457",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -57700,6 +59497,35 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "133180591",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 275992,
+      "version": 1797965456,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/133180591?v=1797965456",
+      "metadataSource": []
+    },
+    {
+      "id": "133182594",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 126108,
+      "version": 1797965463,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/133182594?v=1797965463",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/133182594.lrc?v=1797965463"
     },
     {
       "id": "133378523",
@@ -58340,6 +60166,21 @@
       ]
     },
     {
+      "id": "134997162",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 154343,
+      "version": 1797965425,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/134997162?v=1797965425",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/134997162.lrc?v=1797965425"
+    },
+    {
       "id": "134997173",
       "storage": "FkCensorData_17",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/%%",
@@ -58431,6 +60272,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/134997182.lrc?v=1796668407"
+    },
+    {
+      "id": "135195755",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 208097,
+      "version": 1797965483,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/135195755?v=1797965483",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/135195755.lrc?v=1797965483"
     },
     {
       "id": "135256909",
@@ -58694,7 +60550,7 @@
       "storage": "FkCensorData_21",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/%%",
       "durationMs": 102034,
-      "version": 1796668454,
+      "version": 1797965428,
       "title": "КРАСИВА",
       "artists": [
         "лил кидд"
@@ -58706,7 +60562,7 @@
         "35818895"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/135396480?v=1796668454",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/135396480?v=1797965428",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -59028,6 +60884,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "135893772",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 171595,
+      "version": 1797965447,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/135893772?v=1797965447",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/135893772.lrc?v=1797965447"
     },
     {
       "id": "135962521",
@@ -59413,6 +61284,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/136299256.lrc?v=1795604156"
     },
     {
+      "id": "136303493",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 115226,
+      "version": 1797965423,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/136303493?v=1797965423",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/136303493.txt?v=1797965423"
+    },
+    {
       "id": "136315543",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
@@ -59780,6 +61666,20 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "136907856",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 97366,
+      "version": 1797965475,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/136907856?v=1797965475",
+      "metadataSource": []
     },
     {
       "id": "136947783",
@@ -60560,6 +62460,20 @@
       ]
     },
     {
+      "id": "138397797",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 189219,
+      "version": 1797965472,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/138397797?v=1797965472",
+      "metadataSource": []
+    },
+    {
       "id": "138412039",
       "storage": "FkCensorData_08",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_08/refs/heads/main/tracks/%%",
@@ -61083,6 +62997,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/138624803.txt?v=1796144070"
+    },
+    {
+      "id": "138624806",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 154118,
+      "version": 1797965415,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/138624806?v=1797965415",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/138624806.lrc?v=1797965415"
     },
     {
       "id": "138629224",
@@ -62094,6 +64023,20 @@
       ]
     },
     {
+      "id": "140095666",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 151301,
+      "version": 1797965452,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/140095666?v=1797965452",
+      "metadataSource": []
+    },
+    {
       "id": "140106845",
       "storage": "FkCensorData_11",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/%%",
@@ -62186,6 +64129,20 @@
       ]
     },
     {
+      "id": "140330230",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 184137,
+      "version": 1797965450,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/140330230?v=1797965450",
+      "metadataSource": []
+    },
+    {
       "id": "140330881",
       "storage": "FkCensorData_03",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_03/refs/heads/main/tracks/%%",
@@ -62251,6 +64208,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/140397792.lrc?v=1795982740"
+    },
+    {
+      "id": "140409949",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 137613,
+      "version": 1797965423,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/140409949?v=1797965423",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/140409949.lrc?v=1797965423"
     },
     {
       "id": "140409951",
@@ -62548,6 +64520,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "141109164",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 133538,
+      "version": 1797965422,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/141109164?v=1797965422",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/141109164.lrc?v=1797965422"
     },
     {
       "id": "141110518",
@@ -63345,6 +65332,20 @@
       ]
     },
     {
+      "id": "142704162",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 168623,
+      "version": 1797965414,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/142704162?v=1797965414",
+      "metadataSource": []
+    },
+    {
       "id": "142794900",
       "storage": "FkCensorData_16",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/%%",
@@ -63794,6 +65795,20 @@
       ]
     },
     {
+      "id": "144024238",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 104002,
+      "version": 1797965436,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/144024238?v=1797965436",
+      "metadataSource": []
+    },
+    {
       "id": "144092951",
       "storage": "FkCensorData_23",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
@@ -63888,8 +65903,8 @@
       "id": "144530503",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
-      "durationMs": 180880,
-      "version": null,
+      "durationMs": 180860,
+      "version": 1797965446,
       "title": "Ау",
       "artists": [
         "10AGE",
@@ -63902,10 +65917,11 @@
         "38902809"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/144530503",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/144530503?v=1797965446",
       "metadataSource": [
         "yandex_music.public_api"
-      ]
+      ],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/144530503.lrc?v=1797965446"
     },
     {
       "id": "144535427",
@@ -65902,6 +67918,20 @@
       ]
     },
     {
+      "id": "147212198",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 295853,
+      "version": 1797965480,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/147212198?v=1797965480",
+      "metadataSource": []
+    },
+    {
       "id": "147212199",
       "storage": "FkCensorData_22",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_22/refs/heads/main/tracks/%%",
@@ -66083,6 +68113,20 @@
       ]
     },
     {
+      "id": "147212209",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 266052,
+      "version": 1797965479,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/147212209?v=1797965479",
+      "metadataSource": []
+    },
+    {
       "id": "147212214",
       "storage": "FkCensorData_22",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_22/refs/heads/main/tracks/%%",
@@ -66126,6 +68170,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "147249589",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 119397,
+      "version": 1797965402,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/147249589?v=1797965402",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147249589.lrc?v=1797965402"
     },
     {
       "id": "147251586",
@@ -66239,6 +68298,21 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "147651930",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 84079,
+      "version": 1797965479,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/147651930?v=1797965479",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147651930.lrc?v=1797965479"
     },
     {
       "id": "147713024",
@@ -66854,8 +68928,8 @@
       "id": "148715963",
       "storage": "FkCensorData_21",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/%%",
-      "durationMs": 136960,
-      "version": 1796668409,
+      "durationMs": 137555,
+      "version": 1797965456,
       "title": "Мой день",
       "artists": [
         "Платина",
@@ -66868,7 +68942,7 @@
         "40890576"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/148715963?v=1796668409",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/148715963?v=1797965456",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -66993,8 +69067,8 @@
       "id": "148716093",
       "storage": "FkCensorData_01",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_01/refs/heads/main/tracks/%%",
-      "durationMs": 197360,
-      "version": null,
+      "durationMs": 197625,
+      "version": 1797965447,
       "title": "Бассок",
       "artists": [
         "Платина",
@@ -67007,7 +69081,7 @@
         "40890645"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_01/refs/heads/main/tracks/148716093",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_01/refs/heads/main/tracks/148716093?v=1797965447",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -67103,6 +69177,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/148716110.lrc?v=1794846703"
+    },
+    {
+      "id": "148716112",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 169195,
+      "version": 1797965419,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/148716112?v=1797965419",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/148716112.lrc?v=1797965419"
     },
     {
       "id": "148716115",
@@ -67665,6 +69754,21 @@
       ]
     },
     {
+      "id": "148716960",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 128151,
+      "version": 1797965483,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/148716960?v=1797965483",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/148716960.lrc?v=1797965483"
+    },
+    {
       "id": "148716961",
       "storage": "FkCensorData_16",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/%%",
@@ -67727,6 +69831,21 @@
       ]
     },
     {
+      "id": "148716964",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 140806,
+      "version": 1797965439,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/148716964?v=1797965439",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/148716964.lrc?v=1797965439"
+    },
+    {
       "id": "148716965",
       "storage": "FkCensorData_16",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/%%",
@@ -67760,8 +69879,8 @@
       "id": "148716967",
       "storage": "FkCensorData_02",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/%%",
-      "durationMs": 121905,
-      "version": 1795973680,
+      "durationMs": 121951,
+      "version": 1797965454,
       "title": "Санта Клаус",
       "artists": [
         "Платина"
@@ -67780,11 +69899,12 @@
           "position": 8
         }
       ],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/148716967?v=1795973680",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_02/refs/heads/main/tracks/148716967?v=1797965454",
       "metadataSource": [
         "album.volumes",
         "yandex_music.public_api"
-      ]
+      ],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/148716967.lrc?v=1797965454"
     },
     {
       "id": "148716969",
@@ -68216,8 +70336,8 @@
       "id": "148716996",
       "storage": "FkCensorData_17",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/%%",
-      "durationMs": 151615,
-      "version": 1796057788,
+      "durationMs": 151766,
+      "version": 1797965453,
       "title": "Сердце для ш",
       "artists": [
         "Платина"
@@ -68229,7 +70349,7 @@
         "40891031"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/148716996?v=1796057788",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/148716996?v=1797965453",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -68327,6 +70447,36 @@
       "metadataSource": [
         "yandex_music.public_api"
       ]
+    },
+    {
+      "id": "148784770",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 119095,
+      "version": 1797965470,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/148784770?v=1797965470",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/148784770.lrc?v=1797965470"
+    },
+    {
+      "id": "148808820",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 199523,
+      "version": 1797965418,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/148808820?v=1797965418",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/148808820.lrc?v=1797965418"
     },
     {
       "id": "148825093",
@@ -68513,8 +70663,8 @@
       "id": "149155919",
       "storage": "FkCensorData_14",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/%%",
-      "durationMs": 104124,
-      "version": 1795898756,
+      "durationMs": 104165,
+      "version": 1797965456,
       "title": "Тик так",
       "artists": [
         "LIL KRYSTALLL"
@@ -68526,7 +70676,7 @@
         "41104665"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/149155919?v=1795898756",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/149155919?v=1797965456",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -68554,6 +70704,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149155920.lrc?v=1796740977"
+    },
+    {
+      "id": "149155923",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 175613,
+      "version": 1797965421,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/149155923?v=1797965421",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149155923.lrc?v=1797965421"
     },
     {
       "id": "149155925",
@@ -68651,8 +70816,8 @@
       "id": "149155930",
       "storage": "FkCensorData_14",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/%%",
-      "durationMs": 197959,
-      "version": 1795897164,
+      "durationMs": 160839,
+      "version": 1797965456,
       "title": "Патек",
       "artists": [
         "LIL KRYSTALLL",
@@ -68665,17 +70830,18 @@
         "41104665"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/149155930?v=1795897164",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/149155930?v=1797965456",
       "metadataSource": [
         "yandex_music.public_api"
-      ]
+      ],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149155930.lrc?v=1797965456"
     },
     {
       "id": "149155931",
       "storage": "FkCensorData_18",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%",
       "durationMs": 180048,
-      "version": 1796253572,
+      "version": 1797965456,
       "title": "Скам.",
       "artists": [
         "LIL KRYSTALLL",
@@ -68688,7 +70854,7 @@
         "41104665"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/149155931?v=1796253572",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/149155931?v=1797965456",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -68721,8 +70887,8 @@
       "id": "149155933",
       "storage": "FkCensorData_16",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/%%",
-      "durationMs": 148038,
-      "version": 1795973218,
+      "durationMs": 148088,
+      "version": 1797965456,
       "title": "Братик",
       "artists": [
         "LIL KRYSTALLL",
@@ -68735,7 +70901,7 @@
         "41104665"
       ],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/149155933?v=1795973218",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/149155933?v=1797965456",
       "metadataSource": [
         "yandex_music.public_api"
       ],
@@ -69158,6 +71324,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149218189.txt?v=1795089906"
     },
     {
+      "id": "149218190",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 228807,
+      "version": 1797965463,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/149218190?v=1797965463",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149218190.lrc?v=1797965463"
+    },
+    {
       "id": "149219587",
       "storage": "FkCensorData_07",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_07/refs/heads/main/tracks/%%",
@@ -69410,6 +71591,21 @@
       ]
     },
     {
+      "id": "149649675",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 161325,
+      "version": 1797965468,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/149649675?v=1797965468",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149649675.lrc?v=1797965468"
+    },
+    {
       "id": "149665384",
       "storage": "FkCensorData_10",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_10/refs/heads/main/tracks/%%",
@@ -69500,6 +71696,21 @@
       ]
     },
     {
+      "id": "149966057",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 145972,
+      "version": 1797965443,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/149966057?v=1797965443",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149966057.lrc?v=1797965443"
+    },
+    {
       "id": "149966062",
       "storage": "FkCensorData_18",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%",
@@ -69525,6 +71736,20 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149966062.lrc?v=1796253019"
+    },
+    {
+      "id": "150337047",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 135721,
+      "version": 1797965459,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/150337047?v=1797965459",
+      "metadataSource": []
     },
     {
       "id": "150337076",
@@ -70041,6 +72266,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/151693271.lrc?v=1794961296"
     },
     {
+      "id": "151693442",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 264475,
+      "version": 1797965408,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/151693442?v=1797965408",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/151693442.lrc?v=1797965408"
+    },
+    {
       "id": "151855578",
       "storage": "FkCensorData_10",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_10/refs/heads/main/tracks/%%",
@@ -70297,6 +72537,21 @@
       ]
     },
     {
+      "id": "153116881",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 118933,
+      "version": 1797965433,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/153116881?v=1797965433",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/153116881.lrc?v=1797965433"
+    },
+    {
       "id": "153116884",
       "storage": "FkCensorData_12",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/%%",
@@ -70343,6 +72598,21 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/153140867.txt?v=1796318056"
     },
     {
+      "id": "153145708",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 165721,
+      "version": 1797965406,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/153145708?v=1797965406",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/153145708.lrc?v=1797965406"
+    },
+    {
       "id": "153145715",
       "storage": "FkCensorData_20",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_20/refs/heads/main/tracks/%%",
@@ -70365,6 +72635,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/153145715.lrc?v=1796668370"
+    },
+    {
+      "id": "153145719",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 123112,
+      "version": 1797965449,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/153145719?v=1797965449",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/153145719.txt?v=1797965449"
     },
     {
       "id": "153345658",
@@ -70464,6 +72749,21 @@
         "yandex_music.public_api"
       ],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/153622672.lrc?v=1795078934"
+    },
+    {
+      "id": "153788418",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 124389,
+      "version": 1797965467,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/153788418?v=1797965467",
+      "metadataSource": [],
+      "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/153788418.lrc?v=1797965467"
     },
     {
       "id": "153931057",
@@ -70710,6 +73010,20 @@
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/154295526.lrc?v=1796668472"
     },
     {
+      "id": "154395581",
+      "storage": "FkCensorData_23",
+      "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/%%",
+      "durationMs": 96418,
+      "version": 1797965451,
+      "title": null,
+      "artists": [],
+      "albumTitles": [],
+      "albumIds": [],
+      "albumPositions": [],
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_23/refs/heads/main/tracks/154395581?v=1797965451",
+      "metadataSource": []
+    },
+    {
       "id": "154726087",
       "storage": "FkCensorData_21",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_21/refs/heads/main/tracks/%%",
@@ -70743,13 +73057,13 @@
       "storage": "FkCensorData_20",
       "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_20/refs/heads/main/tracks/%%",
       "durationMs": 89553,
-      "version": 1796668331,
+      "version": 1797965403,
       "title": null,
       "artists": [],
       "albumTitles": [],
       "albumIds": [],
       "albumPositions": [],
-      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_20/refs/heads/main/tracks/154930132?v=1796668331",
+      "audioUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_20/refs/heads/main/tracks/154930132?v=1797965403",
       "metadataSource": [],
       "lyricsUrl": "https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/154930132.lrc?v=1796668331"
     },
